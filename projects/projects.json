@@ -2,15 +2,15 @@
   {
     "id": "gaming_hub",
     "title": "Gaming Hub",
-    "description": "A small companion window for my gaming sessions on Linux: live system stats, a session timer and break reminders. Written by hand in C with GTK4.",
+    "description": "A Linux desktop app that brings my Steam and emulator games into one library and launches them. While I play, it shows live system stats, sound and power controls, and a session timer with break reminders. It opens by itself when a game starts. Written by hand in C with GTK4.",
     "language": "Language: C",
     "github_link": "https://github.com/TomSwb/gaming_hub"
   },
   {
     "id": "gaming_hub_mobile",
     "title": "Gaming Hub Mobile",
-    "description": "A small companion window for my gaming sessions on Linux: live system stats, a session timer and break reminders. Written by hand in C with GTK4.",
-    "language": "Language: C",
+    "description": "The Android companion to Gaming Hub, for my emulator games. It finds the games on my phone, shows them in a list or a grid with covers, search and a platform filter, and opens each one in the right emulator. Nothing runs in the background while I play. My first app in Kotlin and Jetpack Compose.",
+    "language": "Language: Kotlin",
     "github_link": "https://github.com/TomSwb/gaming_hub_mobile"
   },
   {
